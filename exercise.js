@@ -1,4 +1,4 @@
-// // Exercise 1
+// // Exercise 1 variables and strings
 // const name = "John";
 // const age = 20;
 // const school = "UNILAG";
@@ -6,7 +6,7 @@
 
 // console.log(`My name is ${name}and i study at ${school}, I am ${age} yers old"`)
 
-// // Exercise 2
+// // Exercise 2 number and maths
 
 // const num1 = Number(prompt('Enter a number: '));
 // const num2 = Number(prompt('Enter a number: '));
@@ -16,7 +16,7 @@
 // console.log(`Multiplication: ${num1 * num2}`);
 // console.log(`Remainder: ${num1 % num2}`);
 
-// // Exeecise 3
+// // Exercise 3 conditionals
 
 // const grade = prompt("Enter your score");
 // if (grade >= 75){
@@ -36,6 +36,8 @@
 //     console.log("You don't have a grade")
 // };
 
+// // exercise 4 loops
+
 // for (let i = 1; i <= 100; i++){
 //     console.log(i);
 // };
@@ -49,6 +51,7 @@
 //     console.log(table)
 // };
     
+// // exercise 5 - functions
 
 //    function temp (celcius) {
 //    let result = (celcius * 9/5) + 32;
@@ -59,15 +62,12 @@
 // console.log(temp(100));
 
 
-// // function 2
-
 // function birthYear (age){
 //     let result = (2026 - age);
 //     return result
 // };
 // console.log(birthYear(18))
 
-// // function3
 
 // function number (num1, num2){
 //     if (num1 > num2){
@@ -80,8 +80,10 @@
 
 // };
 
-// // console.log(number(2, 5));
+//  console.log(number(2, 5));
 
+
+// // exercise 6
 // const numbers = [4, 2, 9, 1, 7, 3, 8, 5, 6];
 // for (let i = 0; i < numbers.length; i++){
 //     console.log(numbers[i]);
@@ -94,6 +96,8 @@
 //     };
 // };
 // console.log(largest);
+
+// // exercise 7 - array methods
 
 // let sum = 0;
 // for (let i = 0; i < numbers.length; i++){
@@ -119,6 +123,9 @@
 // }, 0)
 // console.log(reducing)
 
+
+// // exercise 8 - Objects
+
 // const student = {
 //     name: "Zainab",
 //     age: "18",
@@ -130,25 +137,33 @@
 // }
 // studentInfo(student)
 
-const students = [
-    { name: "Zainab", age: 18, course: "Software Engineering", gpa: 4.7 },
-    { name: "Ahmed", age: 20, course: "Computer Science", gpa: 3.8 },
-    { name: "Fatima", age: 19, course: "Cybersecurity", gpa: 4.2 },
-    { name: "Emeka", age: 21, course: "Software Engineering", gpa: 3.5 },
-    { name: "Aisha", age: 22, course: "Data Science", gpa: 3.9 }
-]
+// // exercise 9 - array of objects
 
-const finding = students.find(function(student){
-    return student.name === 'Zainab'
-});
-console.log(finding);
+// const students = [
+//     { name: "Zainab", age: 18, course: "Software Engineering", gpa: 4.7 },
+//     { name: "Ahmed", age: 20, course: "Computer Science", gpa: 3.8 },
+//     { name: "Fatima", age: 19, course: "Cybersecurity", gpa: 4.2 },
+//     { name: "Emeka", age: 21, course: "Software Engineering", gpa: 3.5 },
+//     { name: "Aisha", age: 22, course: "Data Science", gpa: 3.9 }
+// ]
 
-const returning = students.filter(function(student){
-    return student.gpa > 3.9
-});
-console.log(returning);
+// const finding = students.find(function(student){
+//     return student.name === 'Zainab'
+// });
+// console.log(finding);
 
-students.sort(function(a, b){
-    return b.gpa - a.gpa
-});
-console.log(students)
+// const returning = students.filter(function(student){
+//     return student.gpa > 3.9
+// });
+// console.log(returning);
+
+// students.sort(function(a, b){
+//     return b.gpa - a.gpa
+// });
+// console.log(students)
+
+console.log('Start');
+setTimeout(function(){
+    console.log('I am the async part')
+}, 3000)
+console.log("End")
